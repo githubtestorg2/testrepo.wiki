@@ -6,7 +6,7 @@
 # Adding new content
 1. Create pull requests that target `integration/X.Y.Z`.
 1. Before merging each pull request, verify that:
-   - the development release segment of `__version_number` in `sarpy/__about__.py` is incremented
+   - the development release segment of `__version_number` in `sarpy/__about__.py` is incremented (e.g. `X.Y.Z.dev1` etc.)
    - `CHANGELOG.md` is updated as appropriate
 1. Branches merged into `integration/X.Y.Z` should be squashed.
 
